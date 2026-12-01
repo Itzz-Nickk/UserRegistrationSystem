@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>User Registration System</h1>
+
+    <div class="container">
+
+        <div id="message">Test Text</div>
+
+        <!-- Registration Form -->
+        <form id="registerForm">
+
+            <h2>Register User</h2>
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="email">Email Address</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" name="phone" placeholder="514-555-1234" required>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <hr>
+
+        <!-- Search Section -->
+        <h2>Search Users</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search users by name"
+        >
+
+        <!-- Results Area -->
+        <div id="results">
+            <!-- AJAX results will appear here -->
+        </div>
+
+        <!-- Status Messages -->
+        <div id="status">
+            <!-- Validation / AJAX messages -->
+        </div>
+
+    </div>
+
+</body>
+</html>

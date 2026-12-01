@@ -1,0 +1,132 @@
+/* Page styling */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+
+.container {
+    width: 420px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Form labels */
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Input fields */
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Focus effect */
+
+input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Button styling */
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Results section */
+
+#results {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    min-height: 60px;
+    background-color: #fafafa;
+}
+
+/* Status messages */
+
+#status {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Validation styles */
+
+.valid {
+    border: 2px solid green;
+}
+
+.invalid {
+    border: 2px solid red;
+}
+
+/* Horizontal rule spacing */
+
+hr {
+    margin: 25px 0;
+}
+
+#message{
+    border: solid black 1px;
+    height: 32px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    padding-top: 8px;
+    display: none;
+}
+
+.green{
+    background-color: green;
+    color:black;
+}
+
+.red{
+    background-color: red;
+    color:black;    
+}
